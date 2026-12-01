@@ -32,12 +32,15 @@ tracking.
 
 ### Project Docs
 Maintains project documentation: `README.md` (what it is and how to use it),
-`ARCHITECTURE.md` (design and patterns), `process-notes/` (per-entry work history),
-and A/B test documentation.
+`ARCHITECTURE.md` (design and patterns), `test.md` (how the tests work and how to run them),
+`process-notes/` (per-entry work history), a `backlog/` folder (work to come back to), and
+A/B test documentation.
 
 **Features:**
 - Consistent, structured process notes as a project evolves
-- README and architecture docs kept in step with the code
+- README, architecture and test docs kept in step with the code
+- A backlog with one file per item, including requests from other projects, and a scan
+  that lists the items of every project in your projects folder
 - A plan reviewer and a code reviewer for use before implementing and before committing
 
 [View Plugin →](https://github.com/ttorres33/project-docs)
