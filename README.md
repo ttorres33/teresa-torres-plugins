@@ -39,8 +39,11 @@ A/B test documentation.
 **Features:**
 - Consistent, structured process notes as a project evolves
 - README, architecture and test docs kept in step with the code
-- A backlog with one file per item, including requests from other projects, and a scan
-  that lists the items of every project in your projects folder
+- A backlog with one file per item, each with a status saying whose turn it is, including
+  requests from other projects, and a scan that lists the items of every project in your
+  projects folder
+- `/work`, which investigates, plans or builds one backlog item at a time, each build on its
+  own branch, and stops for your review between steps
 - A plan reviewer and a code reviewer for use before implementing and before committing
 
 [View Plugin →](https://github.com/ttorres33/project-docs)
