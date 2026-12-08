@@ -53,7 +53,7 @@
     {
       "name": "task-management",
       "description": "Markdown-based task management with daily/weekly views, archiving, and idea tracking",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "category": "productivity",
       "source": {
         "source": "url",
